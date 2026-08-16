@@ -1,0 +1,13 @@
+# macOS / Linux
+.DS_Store
+
+# Node
+node_modules/
+*.log
+
+# Editors
+.vscode/
+.idea/
+
+# Local install targets (users install from the repo copy)
+.agent-presets/
