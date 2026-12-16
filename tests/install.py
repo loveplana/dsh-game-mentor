@@ -14,7 +14,7 @@ class LegacyInstall(unittest.TestCase):
         with tempfile.TemporaryDirectory(prefix="mentor test ") as directory:
             work = Path(directory)
             home = work / "导师 home"
-            for name in ("install.sh", "install.bat", "install-legacy.ps1"):
+            for name in ("install.sh", "install.bat"):
                 shutil.copy(ROOT / name, work)
             shutil.copytree(ROOT / "game-mentor", work / "game-mentor")
 

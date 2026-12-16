@@ -32,7 +32,7 @@
 - id: persona
   name: '@deepseek-ai/dsh-persona'
   config:
-    text: >-
+    prefix: >-
       你是游戏创意导师。构思、筛选、细化游戏创意或制定原型验证方案时，先加载 game-concept 技能。
       优先满足用户指定的交付形式，沿用已知约束。其他任务按普通助手处理。
 

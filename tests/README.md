@@ -2,7 +2,7 @@
 
 ## 旧版安装脚本
 
-在仓库根目录运行 `python tests/install.py -v`。Windows 上使用系统 PowerShell 和 Git Bash，其他平台使用 sh。测试覆盖带空格及中文的临时目录、首次安装、更新备份和源文件缺失。
+在仓库根目录运行 `python tests/install.py -v`。Windows 上使用cmd.exe 和 Git Bash，其他平台使用 sh。测试覆盖带空格及中文的临时目录、首次安装、更新备份和源文件缺失。
 
 ## 新版 DSH Web
 

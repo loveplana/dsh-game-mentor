@@ -24,7 +24,7 @@
 
 ## 安装
 
-### DSH Web（已用 0.3.0-rc.2 验证）
+### DSH Web（已验证 0.2.2-rc.5 和 0.3.0-rc.2）
 
 先准备好能运行的 DSH Web 和 pnpm。从包含 `package.json` 和 `cordis.patch.yml` 的仓库根目录执行：
 
@@ -41,7 +41,9 @@ dsh web
 - 找不到预设时，运行 `dsh web --dump-config`，搜索 `preset-game-mentor`。若没有，检查安装与启动时的 profile 和 `DSH_HOME` 是否一致。
 - 卸载用 `dsh plugin --profile web remove dsh-game-mentor`，然后重启 Web。
 
-### 旧版 DSH（仅适用于扫描 .agent-presets 的版本）
+### 旧版 DSH（已验证 0.1.5-rc.3）
+
+仅适用于扫描 `.agent-presets` 的版本。如果旧安装报 `$.prefix missing required value`，请用此版本更新预设。
 
 Windows 双击 `install.bat`，macOS / Linux 运行 `sh install.sh`。也可手动把 `game-mentor` 目录复制到 `~/.dsh/.agent-presets/`。设置了 `DSH_HOME` 时以它替代 `~/.dsh`。这条安装路径与新版二选一。
 
