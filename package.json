@@ -1,0 +1,13 @@
+{
+  "name": "dsh-game-mentor",
+  "version": "0.2.0",
+  "description": "游戏创意导师 · 从一句灵感到可试玩的最小原型方案",
+  "license": "MIT",
+  "repository": "github:loveplana/dsh-game-mentor",
+  "files": ["cordis.patch.yml", "game-mentor/skills"],
+  "dsh": {
+    "bundle": {
+      "patch": ["./cordis.patch.yml"]
+    }
+  }
+}

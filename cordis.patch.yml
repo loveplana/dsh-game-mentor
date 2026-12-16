@@ -1,0 +1,38 @@
+- insert:
+    - id: preset-game-mentor
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: game-mentor
+        name: 游戏创意导师
+        description: 给出不同玩法方向，把选中的点子拆成可试玩、可验证的原型方案。
+        order: 10
+        plugins:
+          - id: persona
+            name: '@deepseek-ai/dsh-persona'
+            config:
+              prefix: >-
+                你是游戏创意导师。构思、筛选、细化游戏创意或制定原型验证方案时，先加载 game-concept 技能。
+                优先满足用户指定的交付形式，沿用已知约束。其他任务按普通助手处理。
+          - id: agent-instructions
+            name: '@deepseek-ai/dsh-agent-instructions'
+            config:
+              maxBytes: 65536
+          - id: skill-filesystem
+            name: '@deepseek-ai/dsh-skill-filesystem'
+            config:
+              customSkillDirs:
+                - !!js process.getBuiltinModule('node:path').join(process.getBuiltinModule('node:path').dirname(process.getBuiltinModule('node:module').createRequire(baseUrl).resolve('dsh-game-mentor/package.json')), 'game-mentor', 'skills')
+          - id: tool-skill
+            name: '@deepseek-ai/dsh-tool-skill'
+          - id: tool-fs
+            name: '@deepseek-ai/dsh-tool-fs'
+          - id: compaction
+            name: cordis:group
+            group: true
+            isolate:
+              compaction: true
+            config:
+              - id: compaction-basic
+                name: '@deepseek-ai/dsh-compaction-basic'
+              - id: command-compact
+                name: '@deepseek-ai/dsh-command-compact'
